@@ -81,7 +81,9 @@ body {
   .skeleton { animation: none; }
 }
 
-:focus-visible {
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
