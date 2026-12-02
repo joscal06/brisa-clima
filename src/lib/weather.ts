@@ -84,7 +84,7 @@ export function formatHour(isoLocal: string) {
   return m === 0 ? `${h12} ${suffix}` : `${h12}:${String(m).padStart(2, "0")} ${suffix}`;
 }
 
-const DIAS = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
+const DIAS = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
 const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 
 export function formatDay(isoDate: string, index?: number) {
