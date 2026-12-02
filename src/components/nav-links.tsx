@@ -4,12 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-const LINKS = [
-  { href: "/", label: "Inicio" },
-  { href: "/buscar", label: "Buscar" },
-  { href: "/comparar", label: "Comparar" },
-  { href: "/favoritos", label: "Favoritos" },
-];
+import { NAV_LINKS } from "@/lib/nav";
 
 function isActive(pathname: string, href: string) {
   return href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -35,7 +30,7 @@ export function NavLinks() {
   return (
     <>
       <nav aria-label="Principal" className="hidden items-center gap-1 sm:flex">
-        {LINKS.map((l) => (
+        {NAV_LINKS.map((l) => (
           <Link key={l.href} href={l.href} className={linkClass(l.href)} aria-current={isActive(pathname, l.href) ? "page" : undefined}>
             {l.label}
           </Link>
@@ -59,7 +54,7 @@ export function NavLinks() {
           aria-label="Principal (móvil)"
           className="absolute inset-x-0 top-14 flex flex-col gap-1 border-b border-border bg-surface p-3 shadow-lg sm:hidden"
         >
-          {LINKS.map((l) => (
+          {NAV_LINKS.map((l) => (
             <Link
               key={l.href}
               href={l.href}
