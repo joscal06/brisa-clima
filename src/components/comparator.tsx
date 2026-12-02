@@ -79,7 +79,7 @@ function Header({ place, data, loading, error, retry }: { place?: Favorite; data
         </button>
       )}
       {code && data && (
-        <p className="flex items-center gap-2 text-3xl font-semibold tabular-nums">
+        <p className="flex items-center gap-1.5 text-2xl font-semibold tabular-nums sm:gap-2 sm:text-3xl">
           <span role="img" aria-label={code.label}>{code.icon}</span>
           {round(data.current.temperature)}°
         </p>
