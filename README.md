@@ -4,7 +4,8 @@ Aplicación web hecha con **Next.js 16 (App Router) + TypeScript + Tailwind CSS 
 
 Se construyó con la metodología **Vibe Coding**, con un asistente de IA como copiloto. El proceso completo (prompts, iteraciones, decisiones y problemas resueltos) está en [`VIBE_CODING.md`](./VIBE_CODING.md).
 
-- **Producción:** _pendiente de publicar en Vercel_
+- **Producción:** https://brisa-clima-xi.vercel.app
+- **Repositorio:** https://github.com/joscal06/brisa-clima
 - **Datos:** [Open-Meteo](https://open-meteo.com/) (pronóstico, calidad del aire y geocodificación; licencia CC BY 4.0)
 
 ---
